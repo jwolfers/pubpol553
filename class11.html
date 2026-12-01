@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#00274c" />
+    <title>PUBPOL 553 — Unemployment</title>
+    <meta name="description" content="Interactive teaching deck for PUBPOL 553, Chapter 23: Unemployment." />
+    <link rel="stylesheet" href="./class10.css?v=3" />
+    <link rel="stylesheet" href="./class11.css?v=1" />
+  </head>
+  <body>
+    <main id="deck" aria-live="polite">
+      <article class="screen cover" data-time="0:00–0:02" data-label="Welcome">
+        <p class="eyebrow">PUBPOL 553 · Chapter 23</p>
+        <h1>Unemployment</h1>
+        <p class="subtitle">Who counts, why joblessness persists, and what it costs people and communities</p>
+      </article>
+
+      <article class="screen prompt-screen" data-time="0:02–0:05" data-label="Start with their work">
+        <p class="eyebrow">Put one example in chat · Keep chatting all night</p>
+        <h2>Where does unemployment show up in the policy work you do?</h2>
+        <blockquote>Hiring freezes. Workforce shortages. Layoffs. Retraining. A program that helps people find work.</blockquote>
+        <p class="cue">Cold-call two. Tonight we will ask: what exactly is being measured, what is causing the gap, and who pays the cost?</p>
+      </article>
+
+      <article class="screen bridge-screen" data-time="0:05–0:08" data-label="Why this matters">
+        <p class="eyebrow">Chapter 23.5 · The labor market is personal policy infrastructure</p>
+        <h2>Everyone in this room is both a buyer and a seller of labor</h2>
+        <div class="labor-roles"><section><small>As a worker</small><strong>You sell labor</strong><span>Job prospects affect quitting, bargaining, promotion, and pay.</span></section><section><small>As a manager</small><strong>You buy labor</strong><span>Hiring conditions affect vacancies, budgets, and what your organization can deliver.</span></section><section><small>As a policymaker</small><strong>You shape the market</strong><span>Rules can improve matches, protect workers, or make hiring harder.</span></section></div>
+        <p class="takeaway">The unemployment rate is both an economic indicator and a measure of how hard it is to find or fill a job.</p>
+      </article>
+
+      <article class="screen definition-screen" data-time="0:08–0:11" data-label="Define the population">
+        <p class="eyebrow">Chapter 23.1 · Start with the denominator</p>
+        <h2>Before counting unemployment, decide who is in the working-age population</h2>
+        <div class="definition-strip four"><span>Age 16+</span><span>Civilian</span><span>Not institutionalized</span><span>Working-age population</span></div>
+        <p class="takeaway">The BLS measure excludes people in the military and people living in institutions such as prisons, mental-health facilities, or long-term care.</p>
+      </article>
+
+      <article class="screen classify-screen" data-time="0:11–0:17" data-label="Who counts as what?">
+        <div class="screen-heading"><div><p class="eyebrow">Thumbs first · Then click the case</p><h2>Employed, unemployed, or not in the labor force?</h2></div><button class="secondary-button" id="reset-status" type="button">Reset</button></div>
+        <div class="classification-layout"><div class="case-buttons"><button data-status-case="malik" type="button">Malik was laid off and is actively interviewing</button><button data-status-case="zari" type="button">Zari has a job and is searching for a better one</button><button data-status-case="stephanie" type="button">Stephanie works 10 hours a week while seeking a teaching job</button><button data-status-case="taylor" type="button">Taylor plans to start searching next month</button><button data-status-case="wei" type="button">Wei drives for Uber part-time while seeking a retail job</button><button data-status-case="gita" type="button">Gita is a full-time student and is not available to start work</button></div><section class="answer-stage" id="status-stage"><small>Ask the diagnostic questions</small><strong>Are they working? Searching? Available to accept a job?</strong><span>Click a case after the class votes. The official definition is narrower than everyday language.</span></section></div>
+      </article>
+
+      <article class="screen formula-screen" data-time="0:17–0:20" data-label="The three categories">
+        <p class="eyebrow">Chapter 23.1 · Everyone fits somewhere</p>
+        <h2>The working-age population splits into three groups</h2>
+        <div class="population-tree"><section class="population-total"><small>Working-age population</small><strong>Everyone 16+ in the civilian, noninstitutionalized population</strong></section><div class="tree-branches"><section><small>Labor force</small><strong>Employed + unemployed</strong><span>People currently available to produce goods and services</span></section><section><small>Not in the labor force</small><strong>Neither working nor searching</strong><span>Students, retirees, caregivers, people who are ill, and discouraged workers</span></section></div></div>
+        <p class="cue">Ask: “What does this classification make visible—and what does it push out of view?”</p>
+      </article>
+
+      <article class="screen formula-screen" data-time="0:20–0:24" data-label="Calculate the rates">
+        <p class="eyebrow">Chapter 23.1 · The denominator changes the story</p>
+        <h2>Unemployment rate and labor-force participation rate answer different questions</h2>
+        <div class="rate-formulas"><section><small>Unemployment rate</small><strong>Unemployed ÷ labor force</strong><span>“Among people seeking work, how many have not found a job?”</span></section><section><small>Labor-force participation rate</small><strong>Labor force ÷ working-age population</strong><span>“What share of working-age people is working or looking?”</span></section></div>
+        <p class="takeaway">A person who stops searching leaves the labor force. That lowers the unemployment rate, even though the person still does not have a job.</p>
+      </article>
+
+      <article class="screen numbers-screen" data-time="0:24–0:27" data-label="The textbook calculation">
+        <div class="screen-heading"><div><p class="eyebrow">Chapter 23.1 · United States, 2024</p><h2>What do the textbook’s numbers imply?</h2></div><button class="primary-button" id="reveal-rates" type="button">Reveal the rates</button></div>
+        <table class="numbers-table"><thead><tr><th></th><th>Millions of people</th></tr></thead><tbody><tr><th>Working-age population</th><td>268.6</td></tr><tr><th>Employed</th><td>161.3</td></tr><tr><th>Unemployed</th><td>6.8</td></tr><tr><th>Not in the labor force</th><td>100.0</td></tr></tbody></table>
+        <div class="rate-answer" id="rate-answer" hidden><section><small>Labor force</small><strong>168.1 million</strong></section><section><small>Unemployment rate</small><strong>4.0%</strong></section><section><small>Labor-force participation</small><strong>62.6%</strong></section></div>
+        <p class="cue">Ask before revealing: “Which people belong in the unemployment-rate denominator?”</p>
+      </article>
+
+      <article class="screen participation-screen" data-time="0:27–0:31" data-label="Participation changes">
+        <p class="eyebrow">Chapter 23.1 · Employment and nonemployment are not the same</p>
+        <h2>The participation rate tells a different story than the unemployment rate</h2>
+        <div class="participation-grid"><section><small>All working-age adults</small><strong>67.1%</strong><span>Peak labor-force participation in 2000</span></section><section><small>Prime-age adults, 25–54</small><strong>84%</strong><span>Peak in the late 1990s</span></section><section><small>Since 2015</small><strong>Prime-age participation recovered</strong><span>By 2024 it was near its earlier peak, after a Covid interruption</span></section></div>
+        <p class="takeaway">Aging, schooling, caregiving, retirement, and the decision to search all change participation. They do not all show up in the unemployment rate.</p>
+      </article>
+
+      <article class="screen participation-screen" data-time="0:31–0:34" data-label="A gendered history">
+        <p class="eyebrow">Chapter 23.1 · A major source of twentieth-century growth</p>
+        <h2>Women’s paid employment rose while men’s participation declined</h2>
+        <div class="gender-history"><section class="women"><small>Women</small><strong>Participation surged</strong><span>Technology, fertility control, anti-discrimination laws, education, and changing norms opened paid work.</span></section><section class="men"><small>Men</small><strong>Participation fell</strong><span>Among prime-age men, participation fell from 98% in the 1950s to 89% in 2024.</span></section><section class="lesson"><small>Policy lesson</small><strong>“Not working” has many causes</strong><span>Separate retirement, school, caregiving, discouragement, and lack of jobs.</span></section></div>
+        <p class="cue">Invite someone to connect this to a workforce policy they have worked on.</p>
+      </article>
+
+      <article class="screen dynamics-screen" data-time="0:34–0:38" data-label="The labor market is dynamic">
+        <p class="eyebrow">Chapter 23.2 · Think of a busy restaurant</p>
+        <h2>Millions of jobs start and end even when unemployment is low</h2>
+        <div class="restaurant-flow"><section><small>Workers leave jobs</small><strong>5–6 million</strong><span>Quits, layoffs, firings, or exits from the labor force each month</span></section><i>⇄</i><section><small>Workers start jobs</small><strong>5–6 million</strong><span>New businesses, replacements, and expanding organizations</span></section></div>
+        <div class="perusall-note"><strong>The useful picture</strong><span>Jobs are tables in a busy restaurant. Turnover helps new diners find seats. When the restaurant gets backed up, the same number of tables is no longer enough.</span></div>
+      </article>
+
+      <article class="screen sector-screen" data-time="0:38–0:41" data-label="Expanding and shrinking sectors">
+        <p class="eyebrow">Chapter 23.2 · Job loss is not the same as job destruction</p>
+        <h2>A declining sector can still do a lot of hiring</h2>
+        <div class="sector-grid"><section><small>Manufacturing over 25 years</small><strong>Nearly 100 million hired</strong><span>Even while the sector shrank by nearly 5 million jobs</span></section><section><small>What also happened</small><strong>About 105 million quit or lost jobs</strong><span>Turnover creates many openings even in a shrinking sector</span></section><section><small>Where matching is easier</small><strong>Expanding sectors</strong><span>Health care, education, and information technology created more jobs than they lost</span></section></div>
+        <p class="takeaway">Ask whether the problem is a worker who cannot find a table, or a restaurant that has removed too many tables.</p>
+      </article>
+
+      <article class="screen duration-screen" data-time="0:41–0:44" data-label="Unemployment spells">
+        <p class="eyebrow">Chapter 23.2 · Most spells are short, but the tail matters</p>
+        <h2>Long-term unemployment changes the problem</h2>
+        <div class="duration-grid"><section><small>Typical spell</small><strong>Back at work within 10 weeks</strong><span>Most people find a job within a month</span></section><section><small>Long-term unemployed</small><strong>More than 6 months</strong><span>In early 2025, about one in five unemployed people were long-term unemployed</span></section><section><small>Why the tail grows</small><strong>Skills, contacts, and hope fade</strong><span>Employers also become less likely to interview someone with a long gap</span></section></div>
+        <p class="cue">Ask: “What would your program do differently for someone unemployed for two weeks versus two years?”</p>
+      </article>
+
+      <article class="screen alternative-screen" data-time="0:44–0:48" data-label="Widen the lens">
+        <div class="screen-heading"><div><p class="eyebrow">Chapter 23.2 · The official rate is a starting point</p><h2>What counts as underutilized labor?</h2></div><button class="secondary-button" id="reveal-alternatives" type="button">Widen the lens</button></div>
+        <div class="alternative-bars"><section><small>U-3</small><strong>Official unemployment</strong><span>People without jobs who are actively searching and available</span></section><section><small>U-5</small><strong>Add marginally attached workers</strong><span>People who want work and searched within the past year</span></section><section><small>U-6</small><strong>Add involuntarily part-time workers</strong><span>People working part-time who want full-time work</span></section></div>
+        <div class="alternative-answer" id="alternative-answer" hidden><strong>Textbook rule of thumb</strong><span>The broadest measure is roughly twice the standard unemployment rate. The measures tend to move together over time.</span></div>
+        <p class="cue">Thumbs up: “The official measure is the right measure for every policy question.” Then widen the lens.</p>
+      </article>
+
+      <article class="screen labor-market-screen" data-time="0:48–0:51" data-label="The frictionless benchmark">
+        <p class="eyebrow">Chapter 23.3 · Start with supply and demand</p>
+        <h2>In a frictionless labor market, the wage clears the market</h2>
+        <div class="labor-graph-wrap"><svg class="labor-graph" viewBox="0 0 700 380" role="img" aria-label="Labor supply and demand curves intersect at an equilibrium wage and employment level"><line class="axis" x1="75" y1="320" x2="650" y2="320"/><line class="axis" x1="75" y1="320" x2="75" y2="35"/><path class="demand-line" d="M125 70 C250 125 350 190 585 295"/><path class="supply-line" d="M125 295 C260 245 375 165 585 70"/><circle class="equilibrium-dot" cx="350" cy="185" r="8"/><text x="15" y="55">Wage</text><text x="610" y="355">Labor</text><text x="365" y="177">Equilibrium</text><text x="495" y="105">Labor supply</text><text x="485" y="275">Labor demand</text></svg><section class="graph-note"><strong>At the intersection</strong><span>Quantity of labor supplied equals quantity demanded.</span><span>A worker willing to work at the market wage can find a job.</span></section></div>
+        <p class="takeaway">Real-world unemployment means the labor market is not bringing supply and demand into balance.</p>
+      </article>
+
+      <article class="screen types-screen" data-time="0:51–0:54" data-label="Three types">
+        <p class="eyebrow">Chapter 23.3 · Diagnose the source before prescribing</p>
+        <h2>Frictional, structural, and cyclical unemployment are different problems</h2>
+        <div class="types-grid"><section><b>1</b><strong>Frictional</strong><span>Workers and jobs need time to find each other.</span></section><section><b>2</b><strong>Structural</strong><span>More people want jobs at the prevailing wage than employers want to hire.</span></section><section><b>3</b><strong>Cyclical</strong><span>A downturn reduces the economy’s use of labor and other resources.</span></section></div>
+        <p class="cue">Classify a policy problem from the opening chat. What kind of unemployment does it describe?</p>
+      </article>
+
+      <article class="screen friction-screen" data-time="0:54–0:57" data-label="Frictional unemployment">
+        <p class="eyebrow">Chapter 23.3 · Matching takes time</p>
+        <h2>Frictional unemployment is the time spent finding a good match</h2>
+        <div class="friction-grid"><section><small>Why it happens</small><strong>Workers search</strong><span>People leave jobs for better opportunities, personal obligations, or a break.</span></section><section><small>What changes it</small><strong>Matching technology</strong><span>Job boards, referrals, networks, and better information can reduce search time.</span></section><section><small>The trade-off</small><strong>Income support</strong><span>Benefits make unemployment less painful but can reduce the urgency of accepting a job.</span></section></div>
+        <p class="takeaway">Some frictional unemployment is useful: people can find jobs that use their skills rather than taking the first available job.</p>
+      </article>
+
+      <article class="screen structural-screen" data-time="0:57–1:01" data-label="Structural unemployment">
+        <p class="eyebrow">Chapter 23.3 · Wages above the clearing level</p>
+        <h2>Structural unemployment is a surplus of workers at the prevailing wage</h2>
+        <div class="structural-graph-wrap"><svg class="structural-graph" viewBox="0 0 700 380" role="img" aria-label="Labor supply and demand with a minimum wage above equilibrium, creating structural unemployment"><line class="axis" x1="75" y1="320" x2="650" y2="320"/><line class="axis" x1="75" y1="320" x2="75" y2="35"/><path class="demand-line" d="M125 70 C250 125 350 190 585 295"/><path class="supply-line" d="M125 295 C260 245 375 165 585 70"/><line class="wage-line" x1="120" y1="125" x2="585" y2="125"/><line class="gap-line" x1="245" y1="315" x2="470" y2="315"/><text x="20" y="55">Wage</text><text x="610" y="355">Labor</text><text x="450" y="116">Prevailing wage</text><text x="300" y="345">Structural unemployment</text><text x="145" y="285">Labor demanded</text><text x="475" y="90">Labor supplied</text></svg><section class="graph-note"><strong>At a wage above equilibrium</strong><span>Employers hire fewer workers.</span><span>More workers want jobs.</span><span>The gap is structural unemployment.</span></section></div>
+      </article>
+
+      <article class="screen structural-causes-screen" data-time="1:01–1:04" data-label="What holds wages up?">
+        <p class="eyebrow">Chapter 23.3 · Institutional causes</p>
+        <h2>Unions, job protection, and minimum wages can create trade-offs</h2>
+        <div class="institution-cause-grid"><section><b>Unions</b><span>Can raise wages and improve working conditions, while affecting hiring.</span></section><section><b>Job protection</b><span>Can protect workers, while making employers more cautious about hiring.</span></section><section><b>Minimum wage laws</b><span>Can raise pay for some workers, while reducing jobs for others when binding.</span></section></div>
+        <p class="takeaway">The chapter’s policy question is not “Are protections good or bad?” It is whether the protection’s benefits justify the employment trade-off.</p>
+      </article>
+
+      <article class="screen minimum-wage-screen" data-time="1:04–1:07" data-label="The minimum-wage debate">
+        <p class="eyebrow">Chapter 23.3 · Apply elasticity intuition carefully</p>
+        <h2>Higher minimum wages create the largest unemployment risk for the workers affected</h2>
+        <div class="minimum-wage-grid"><section><small>Who is most exposed?</small><strong>Teenagers and low-wage workers</strong><span>The minimum wage applies to a relatively small subgroup of workers.</span></section><section><small>What does the evidence say?</small><strong>Overall unemployment changes little</strong><span>Many studies find small employment effects, though economists disagree about the size.</span></section><section><small>What changes the effect?</small><strong>How high is the wage?</strong><span>The higher the minimum wage sits above the market-clearing wage, the larger the potential gap.</span></section></div>
+        <p class="cue">Ask: “Would you describe this as a question of values, evidence, or both?”</p>
+      </article>
+
+      <article class="screen cyclical-screen" data-time="1:07–1:10" data-label="Cyclical unemployment">
+        <p class="eyebrow">Chapter 23.3 · Preview of the business-cycle chapters</p>
+        <h2>Cyclical unemployment appears when the economy is using too few resources</h2>
+        <div class="cycle-flow"><section><small>Downturn</small><strong>Demand or supply shock</strong><span>Firms sell less or face higher costs.</span></section><i>→</i><section><small>Idle resources</small><strong>Factories and workers sit unused</strong><span>Output falls below what the economy could produce.</span></section><i>→</i><section><small>Recovery</small><strong>Unemployment falls</strong><span>As the economy strengthens, workers return to jobs.</span></section></div>
+        <p class="takeaway">Cyclical unemployment moves the economy around its equilibrium unemployment rate. Chapter 29 will explain the shocks that drive the cycle.</p>
+      </article>
+
+      <article class="screen equilibrium-screen" data-time="1:10–1:12" data-label="The equilibrium rate">
+        <p class="eyebrow">Chapter 23.3 · Never zero in a dynamic economy</p>
+        <h2>Equilibrium unemployment = frictional + structural unemployment</h2>
+        <div class="equilibrium-equation"><span>Equilibrium unemployment rate</span><strong>=</strong><span>Frictional unemployment</span><strong>+</strong><span>Structural unemployment</span></div>
+        <p class="takeaway">The economy tends to return to this rate. Cyclical unemployment pushes the actual rate above or below it.</p>
+      </article>
+
+      <article class="screen costs-screen" data-time="1:12–1:15" data-label="Economic costs">
+        <p class="eyebrow">Chapter 23.4 · The bill arrives over time</p>
+        <h2>Unemployment costs more than the missing paycheck</h2>
+        <div class="cost-grid"><section><b>Now</b><strong>Lost wages</strong><span>Workers and families draw down savings.</span></section><section><b>Later</b><strong>Lower future pay</strong><span>Skills, contacts, and promotion opportunities can be lost.</span></section><section><b>Public budget</b><strong>Less tax revenue</strong><span>Safety-net spending rises when more people need help.</span></section><section><b>Economy</b><strong>Lost output</strong><span>Idle workers and machines produce less than they could.</span></section></div>
+      </article>
+
+      <article class="screen hysteresis-screen" data-time="1:15–1:17" data-label="Hysteresis">
+        <p class="eyebrow">Chapter 23.4 · Temporary shocks can leave permanent marks</p>
+        <h2>High unemployment today can raise equilibrium unemployment tomorrow</h2>
+        <div class="hysteresis-flow"><section><small>Shock</small><strong>Unemployment rises</strong><span>People lose work and search becomes harder.</span></section><i>→</i><section><small>Scarring</small><strong>Skills and contacts fade</strong><span>Some employers discount a long gap on a résumé.</span></section><i>→</i><section><small>After recovery</small><strong>Matching remains slower</strong><span>The equilibrium unemployment rate can stay higher.</span></section></div>
+        <p class="cue">Ask: “What would a policy need to preserve during a recession: income, skills, networks, or all three?”</p>
+      </article>
+
+      <article class="screen social-costs-screen" data-time="1:17–1:19" data-label="Social costs">
+        <p class="eyebrow">Chapter 23.4 · Work supplies more than income</p>
+        <h2>Unemployment reaches into health, family, and community life</h2>
+        <div class="social-grid"><section><strong>Well-being</strong><span>More stress, depression, anxiety, and isolation</span></section><section><strong>Family</strong><span>Higher risk of divorce and financial strain</span></section><section><strong>Health</strong><span>Job loss is associated with worse health and higher mortality</span></section><section><strong>Children</strong><span>Worse school, mental-health, and later employment outcomes</span></section></div>
+        <p class="takeaway">The social costs explain why unemployment insurance and employment policy are not merely questions about income replacement.</p>
+      </article>
+
+      <article class="screen policy-screen" data-time="1:19–1:20" data-label="At work this week">
+        <p class="eyebrow">Chapter 23.5 · Use the framework at work</p>
+        <h2>When someone says “unemployment,” ask four questions</h2>
+        <div class="policy-questions"><section><b>1</b><strong>Who is being counted?</strong><span>Employed, unemployed, or outside the labor force?</span></section><section><b>2</b><strong>What kind of gap is this?</strong><span>Frictional, structural, or cyclical?</span></section><section><b>3</b><strong>What does the policy trade off?</strong><span>Matching, protection, income support, or hiring?</span></section><section><b>4</b><strong>What costs persist?</strong><span>Lost output today, or scarring tomorrow?</span></section></div>
+        <div class="exit-prompt"><span>Then ask: <b>What would make it easier for this worker and this job to find each other?</b></span></div>
+      </article>
+    </main>
+
+    <header class="topbar"><strong>PUBPOL 553</strong><span id="screen-time"></span></header>
+    <footer class="controls" aria-label="Deck controls"><button id="prev" type="button" aria-label="Previous screen">←</button><div class="screen-meta"><strong id="screen-label"></strong><span id="screen-count"></span></div><button id="fullscreen" type="button">Full screen</button><button id="next" type="button" aria-label="Next screen">→</button></footer>
+    <script src="./class11.js?v=1"></script>
+  </body>
+</html>
