@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#00274c" />
+    <title>PUBPOL 553 — Money and Inflation</title>
+    <meta name="description" content="Interactive teaching deck for PUBPOL 553, Chapter 24: Inflation and Money." />
+    <link rel="stylesheet" href="./class10.css?v=3" />
+    <link rel="stylesheet" href="./class11.css?v=1" />
+    <link rel="stylesheet" href="./class12.css?v=1" />
+  </head>
+  <body>
+    <main id="deck" aria-live="polite">
+      <article class="screen cover" data-time="0:00–0:02" data-label="Welcome">
+        <p class="eyebrow">PUBPOL 553 · Chapter 24</p>
+        <h1>Money and Inflation</h1>
+        <p class="subtitle">How to measure changing prices, adjust the numbers, and understand what money makes possible</p>
+      </article>
+
+      <article class="screen prompt-screen" data-time="0:02–0:05" data-label="Start with their work">
+        <p class="eyebrow">Put one example in chat · Keep chatting</p>
+        <h2>Where does inflation show up in the policy work you do?</h2>
+        <blockquote>Budgets. Wages. Grants. Contracts. Housing. Benefits. Procurement.</blockquote>
+        <p class="cue">Cold-call two. Tonight we will keep asking: which prices matter, which measure fits, and whose purchasing power changes?</p>
+      </article>
+
+      <article class="screen bridge-screen" data-time="0:05–0:09" data-label="The Coke warning">
+        <p class="eyebrow">Chapter 24 · A story about two expensive mistakes</p>
+        <h2>Coca-Cola learned that yesterday’s dollars do not stay yesterday’s dollars</h2>
+        <div class="coke-story"><section><small>Contract</small><strong>92¢ per gallon forever</strong><span>As sugar, rent, transport, and wages rose, Coke’s production costs rose too.</span></section><i>→</i><section><small>Vending machines</small><strong>5¢ per bottle</strong><span>The machine could accept one nickel and could not give change, even as other prices rose.</span></section><i>→</i><section><small>Policy question</small><strong>What did Coke miss?</strong><span>Inflation changes the real value of every nominal price, wage, contract, and payment.</span></section></div>
+        <p class="takeaway">The chapter’s practical promise: before comparing dollar amounts, ask what those dollars can buy.</p>
+      </article>
+
+      <article class="screen definition-screen" data-time="0:09–0:12" data-label="Define inflation">
+        <p class="eyebrow">Chapter 24.1 · The basic distinction</p>
+        <h2>Inflation is a generalized rise in prices</h2>
+        <div class="definition-strip four"><span>Average prices rise</span><span>Cost of living rises</span><span>Money buys less</span><span>Wages may rise too</span></div>
+        <p class="takeaway">A single price increase can be a relative-price change. Inflation describes what happens to the overall price level.</p>
+      </article>
+
+      <article class="screen classify-screen" data-time="0:12–0:17" data-label="Is it inflation?">
+        <div class="screen-heading"><div><p class="eyebrow">Thumbs up or down · Then click</p><h2>Is this inflation, a relative-price change, or neither?</h2></div><button class="secondary-button" id="reset-inflation" type="button">Reset</button></div>
+        <div class="classification-layout"><div class="case-buttons"><button data-inflation-case="rent" type="button">Average rent rises 4% across the country</button><button data-inflation-case="house" type="button">One house near a new train station rises 15%</button><button data-inflation-case="phone" type="button">A new phone costs the same but does much more</button><button data-inflation-case="eggs" type="button">Eggs rise 30% while most other prices barely move</button><button data-inflation-case="basket" type="button">The CPI basket rises 3% in a year</button><button data-inflation-case="gas" type="button">Gas falls 10% while food and rent rise</button></div><section class="answer-stage" id="inflation-stage"><small>Ask the diagnostic question</small><strong>Did the overall price level rise?</strong><span>Click a case after the class votes. Inflation and relative-price changes can occur at the same time.</span></section></div>
+      </article>
+
+      <article class="screen basket-screen" data-time="0:17–0:21" data-label="The CPI basket">
+        <p class="eyebrow">Chapter 24.1 · What the CPI measures</p>
+        <h2>The CPI follows the cost of a representative basket</h2>
+        <div class="basket-layout"><div class="basket-visual"><section class="basket-big"><b>Housing</b><span>Largest share of household spending</span></section><section><b>Transportation</b><span>Cars, fuel, transit, airfares</span></section><section><b>Food</b><span>Groceries and restaurants</span></section><section><b>Everything else</b><span>Medical care, education, recreation, communication, apparel</span></section></div><div class="basket-note"><strong>Weights matter</strong><span>A 10% rise in housing prices moves measured inflation much more than a 10% rise in a small spending category.</span><span>Ask: whose basket does your organization care about?</span></div></div>
+        <p class="cue">Invite a student to name a population whose cost of living the ordinary CPI may represent poorly.</p>
+      </article>
+
+      <article class="screen max-screen" data-time="0:21–0:26" data-label="Calculate Max’s inflation">
+        <div class="screen-heading"><div><p class="eyebrow">Chapter 24.1 · The textbook’s calculation</p><h2>Max’s fixed basket costs more because each price changed differently</h2></div><button class="primary-button" id="reveal-max" type="button">Reveal the answer</button></div>
+        <table class="numbers-table max-table"><thead><tr><th>Max’s basket</th><th>2023 price</th><th>2024 price</th><th>2023 cost</th><th>2024 cost</th></tr></thead><tbody><tr><th>730 cans of food</th><td>$1.80</td><td>$1.85</td><td>$1,314</td><td>$1,351</td></tr><tr><th>6 bags of kibble</th><td>$40</td><td>$41</td><td>$240</td><td>$246</td></tr><tr><th>2 vet visits</th><td>$60</td><td>$65</td><td>$120</td><td>$130</td></tr><tr><th>2 chew toys</th><td>$10</td><td>$11</td><td>$20</td><td>$22</td></tr><tr class="total-row"><th>Basket total</th><td></td><td></td><td>$1,694</td><td>$1,749</td></tr></tbody></table>
+        <div class="calculation-answer" id="max-answer" hidden><strong>Max’s inflation rate: 3.2%</strong><span>($1,749 − $1,694) ÷ $1,694 × 100</span></div>
+        <p class="cue">Ask: “Why does canned food matter more than chew toys in Max’s inflation rate?”</p>
+      </article>
+
+      <article class="screen three-card-screen" data-time="0:26–0:30" data-label="What the CPI misses">
+        <p class="eyebrow">Chapter 24.1 · Measuring the true cost of living</p>
+        <h2>The CPI can overstate the rise in the cost of living</h2>
+        <div class="three-card-grid"><section><small>Quality improvements</small><strong>More phone for the same price</strong><span>A fixed-price phone with better storage, battery, and camera is partly a quality-adjusted price decrease.</span></section><section><small>New products</small><strong>The first smartphone</strong><span>The CPI could not record the value created by a product that did not exist in the old basket.</span></section><section><small>Substitution</small><strong>Bananas become expensive</strong><span>People switch toward oranges or apples, but a fixed basket keeps buying the same bananas.</span></section></div>
+        <p class="takeaway">The textbook’s estimate: these problems together may make the CPI overstate the rising cost of living by nearly 1 percentage point per year.</p>
+      </article>
+
+      <article class="screen measure-screen" data-time="0:30–0:35" data-label="Choose the measure">
+        <div class="screen-heading"><div><p class="eyebrow">Chapter 24.2 · Different tasks need different measures</p><h2>Which inflation measure would you use?</h2></div><button class="secondary-button" id="reset-measure" type="button">Reset</button></div>
+        <div class="measure-layout"><div class="measure-buttons"><button data-measure="cola" type="button">A union wants a cost-of-living adjustment</button><button data-measure="fed" type="button">The Federal Reserve sets monetary policy</button><button data-measure="firm" type="button">A manufacturer tracks input costs</button><button data-measure="gdp" type="button">An analyst converts nominal GDP into real GDP</button><button data-measure="trend" type="button">A forecaster wants the underlying trend</button></div><section class="answer-stage" id="measure-stage"><small>Ask what the measure is for</small><strong>CPI, PCE, core inflation, PPI, or the GDP deflator?</strong><span>There is no single “true” inflation number. The task determines the useful measure.</span></section></div>
+      </article>
+
+      <article class="screen measure-map-screen" data-time="0:35–0:38" data-label="The measure map">
+        <p class="eyebrow">Chapter 24.2 · A quick reference</p>
+        <h2>The right measure depends on the question</h2>
+        <div class="measure-map"><section><b>CPI</b><strong>Household cost of living</strong><span>Useful for contracts and cost-of-living adjustments</span></section><section><b>PCE</b><strong>Fed’s 2% target</strong><span>Updates the basket and includes items paid for by others</span></section><section><b>Core inflation</b><strong>Underlying trend</strong><span>Excludes volatile food and energy prices</span></section><section><b>PPI</b><strong>Business input costs</strong><span>Tracks prices entering production</span></section><section><b>GDP deflator</b><strong>Domestic production</strong><span>Includes everything produced here and excludes imports</span></section></div>
+      </article>
+
+      <article class="screen starwars-screen" data-time="0:38–0:42" data-label="Adjust for inflation">
+        <div class="screen-heading"><div><p class="eyebrow">Chapter 24.3 · Nominal dollars can mislead</p><h2>Which Star Wars film had the bigger box office?</h2></div><button class="primary-button" id="reveal-starwars" type="button">Convert to 2024 dollars</button></div>
+        <div class="starwars-grid"><section><small>The Force Awakens, 2015</small><strong>$937 million</strong><span>CPI = 237.0</span></section><section><small>Original Star Wars, 1977</small><strong>$307 million</strong><span>CPI = 60.6</span></section></div>
+        <div class="calculation-answer" id="starwars-answer" hidden><strong>Original Star Wars: $1,589 million in 2024 dollars</strong><span>The Force Awakens: $1,240 million. Convert by multiplying past dollars by CPI today ÷ CPI then.</span></div>
+        <p class="cue">Thumbs up or down before revealing: “The movie with the larger nominal revenue was more successful.”</p>
+      </article>
+
+      <article class="screen real-nominal-screen" data-time="0:42–0:46" data-label="Real and nominal">
+        <p class="eyebrow">Chapter 24.3 · The distinction travels everywhere</p>
+        <h2>Nominal growth can hide a decline in real purchasing power</h2>
+        <div class="real-nominal-grid"><section><small>Nominal</small><strong>Measured in current dollars</strong><span>Changes can reflect more output, higher prices, or both.</span></section><section><small>Real</small><strong>Inflation-adjusted</strong><span>Holds prices constant so the quantity or purchasing power is visible.</span></section><section><small>Textbook example</small><strong>Apple revenue rose 2%</strong><span>But the CPI rose 3%, so real revenue fell about 1%.</span></section></div>
+        <p class="takeaway">Whenever you compare budgets, wages, grants, revenues, or benefits across years, ask whether the comparison should be nominal or real.</p>
+      </article>
+
+      <article class="screen interest-screen" data-time="0:46–0:50" data-label="Real interest rates">
+        <div class="screen-heading"><div><p class="eyebrow">Chapter 24.3 · The return that matters</p><h2>What matters to a saver is what the interest can buy</h2></div><button class="secondary-button" id="reveal-interest" type="button">Reveal the calculation</button></div>
+        <div class="interest-grid"><section><small>Nominal rate</small><strong>5%</strong><span>The stated return in dollars</span></section><section><small>Inflation</small><strong>3%</strong><span>The rise in the price level</span></section><section><small>Real rate</small><strong>≈ 2%</strong><span>Nominal interest minus inflation</span></section></div>
+        <div class="calculation-answer" id="interest-answer" hidden><strong>$100 saved for a year buys about $2 more stuff</strong><span>Real interest rate ≈ 5% − 3% = 2%. For larger rates, the exact formula is slightly different.</span></div>
+        <p class="cue">Ask: “Which side of your work tracks nominal interest rates, and which side tracks real rates?”</p>
+      </article>
+
+      <article class="screen money-illusion-screen" data-time="0:50–0:54" data-label="Money illusion">
+        <p class="eyebrow">Chapter 24.3 · A common decision error</p>
+        <h2>Money illusion makes nominal changes feel more real than they are</h2>
+        <div class="illusion-grid"><section><small>Offer A</small><strong>Pay rises 3%</strong><span>Inflation is 0%.</span></section><section><small>Offer B</small><strong>Pay rises 5%</strong><span>Inflation is 4%.</span></section><section><small>What people often prefer</small><strong>Offer B</strong><span>Even though both offers raise real pay by about 1 percentage point less than they first appear.</span></section></div>
+        <p class="takeaway">A nominal pay cut feels especially painful, so employers often avoid cutting wages even when a small real cut would save jobs.</p>
+      </article>
+
+      <article class="screen money-functions-screen" data-time="0:54–0:58" data-label="What money does">
+        <div class="screen-heading"><div><p class="eyebrow">Chapter 24.4 · Money makes specialization possible</p><h2>Money performs three jobs</h2></div><button class="secondary-button" id="reset-money" type="button">Reset</button></div>
+        <div class="money-function-layout"><div class="function-buttons"><button data-money-function="exchange" type="button">You pay $10.25 to cross a bridge</button><button data-money-function="account" type="button">You compare a $25 lamp with a $30 lamp</button><button data-money-function="value" type="button">You leave $1,000 in a savings account</button></div><section class="answer-stage" id="money-stage"><small>Ask what money is doing</small><strong>Medium of exchange, unit of account, or store of value?</strong><span>Money removes the need for a double coincidence of wants and gives people a common way to compare and save value.</span></section></div>
+      </article>
+
+      <article class="screen money-functions-map" data-time="0:58–1:01" data-label="Three functions">
+        <p class="eyebrow">Chapter 24.4 · The useful map</p>
+        <h2>Inflation interferes with all three functions</h2>
+        <div class="functions-map"><section><b>1</b><strong>Medium of exchange</strong><span>Hand money over to buy goods and services.</span><em>High inflation makes people rush to spend it.</em></section><section><b>2</b><strong>Unit of account</strong><span>Use dollars to measure value, debts, and contracts.</span><em>Unstable dollars make comparisons harder.</em></section><section><b>3</b><strong>Store of value</strong><span>Hold purchasing power for later.</span><em>Inflation erodes cash that earns no interest.</em></section></div>
+      </article>
+
+      <article class="screen hyper-screen" data-time="1:01–1:04" data-label="Hyperinflation">
+        <p class="eyebrow">Chapter 24.4 · When money stops working</p>
+        <h2>Hyperinflation turns ordinary exchange into a race to spend</h2>
+        <div class="hyper-flow"><section><small>Prices double rapidly</small><strong>Cash loses value</strong><span>People cannot rely on money tomorrow.</span></section><i>→</i><section><small>Money functions fail</small><strong>Barter and foreign currency return</strong><span>People search for another store of value and unit of account.</span></section><i>→</i><section><small>Economic life suffers</small><strong>Every transaction becomes difficult</strong><span>The textbook uses Germany in 1922–23 and Venezuela as examples.</span></section></div>
+        <p class="takeaway">The point is not that every inflation episode becomes hyperinflation. It is that money is productive infrastructure, and confidence in it matters.</p>
+      </article>
+
+      <article class="screen cost-screen" data-time="1:04–1:09" data-label="Costs of inflation">
+        <div class="screen-heading"><div><p class="eyebrow">Chapter 24.4 · Expected and unexpected costs</p><h2>What kind of cost is this?</h2></div><button class="secondary-button" id="reset-costs" type="button">Reset</button></div>
+        <div class="cost-layout"><div class="cost-buttons"><button data-cost-case="menu" type="button">A restaurant reprints menus every month</button><button data-cost-case="shoe" type="button">A household visits the bank more often to avoid holding cash</button><button data-cost-case="signal" type="button">A producer cannot tell whether a price rose because demand rose</button><button data-cost-case="redistribute" type="button">Unexpected inflation lowers the real value of a fixed-rate loan</button></div><section class="answer-stage" id="cost-stage"><small>Classify the cost</small><strong>Menu costs, shoe-leather costs, confused signals, or redistribution?</strong><span>Expected inflation still uses resources. Unexpected inflation also scrambles information and changes who gains and loses.</span></section></div>
+      </article>
+
+      <article class="screen redistribution-screen" data-time="1:09–1:13" data-label="Who gains and loses">
+        <p class="eyebrow">Chapter 24.4 · Unexpected inflation changes real contracts</p>
+        <h2>When inflation is higher than expected, borrowers gain and lenders lose</h2>
+        <div class="redistribution-grid"><section><small>Contract</small><strong>Nominal rate = 5%</strong><span>A lender expects 2% inflation, so the expected real rate is about 3%.</span></section><section><small>What happens</small><strong>Inflation = 4%</strong><span>The realized real rate falls to about 1%.</span></section><section><small>Distribution</small><strong>Borrower gains</strong><span>The borrower repays in dollars that buy less than the lender expected.</span></section></div>
+        <p class="cue">Ask: “Which public programs or contracts in your work are written in nominal dollars?”</p>
+      </article>
+
+      <article class="screen fallacy-screen" data-time="1:13–1:16" data-label="The inflation fallacy">
+        <p class="eyebrow">Chapter 24.4 · A politically powerful mistake</p>
+        <h2>Higher prices do not tell you what happened to purchasing power</h2>
+        <div class="fallacy-grid"><section><strong>The buyer</strong><span>Pays more for groceries, rent, or a haircut.</span></section><section><strong>The seller</strong><span>Receives more revenue, which helps pay higher wages and input costs.</span></section><section><strong>The worker</strong><span>May receive a higher nominal wage, but the real wage depends on inflation.</span></section></div>
+        <p class="takeaway">Inflation becomes costly when prices and wages do not adjust together, when money’s signals become noisy, or when unexpected changes redistribute wealth.</p>
+      </article>
+
+      <article class="screen policy-screen" data-time="1:16–1:19" data-label="At work this week">
+        <p class="eyebrow">Chapter 24.5 · Bring the chapter back to policy work</p>
+        <h2>When a policy document uses dollars, ask four questions</h2>
+        <div class="policy-questions"><section><b>1</b><strong>Which price index?</strong><span>CPI, PCE, core inflation, PPI, or GDP deflator?</span></section><section><b>2</b><strong>Nominal or real?</strong><span>Are we comparing dollars or purchasing power?</span></section><section><b>3</b><strong>Expected or unexpected?</strong><span>Who signed the contract, and what did they expect?</span></section><section><b>4</b><strong>Whose basket?</strong><span>Does the average CPI describe the people affected?</span></section></div>
+        <div class="exit-prompt"><span>Put one policy number in chat and translate it: <b>what does it buy, for whom, and compared with when?</b></span></div>
+      </article>
+
+      <article class="screen closing-screen" data-time="1:19–1:20" data-label="Close">
+        <p class="eyebrow">Chapter 24 · The practical lesson</p>
+        <h2>Before trusting a dollar amount, put it in context</h2>
+        <div class="closing-line"><span>Measure the price change</span><i>→</i><span>Adjust the dollars</span><i>→</i><span>Ask what money is doing</span></div>
+        <p class="takeaway">The hard part is rarely the arithmetic. It is choosing the comparison that answers the policy question.</p>
+      </article>
+    </main>
+
+    <header class="topbar"><strong>PUBPOL 553</strong><span id="screen-time"></span></header>
+    <footer class="controls" aria-label="Deck controls"><button id="prev" type="button" aria-label="Previous screen">←</button><div class="screen-meta"><strong id="screen-label"></strong><span id="screen-count"></span></div><button id="fullscreen" type="button">Full screen</button><button id="next" type="button" aria-label="Next screen">→</button></footer>
+    <script src="./class12.js?v=1"></script>
+  </body>
+</html>
