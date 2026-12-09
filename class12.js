@@ -83,9 +83,18 @@
 
   const maxAnswer = document.getElementById('max-answer');
   const revealMax = document.getElementById('reveal-max');
-  revealMax.addEventListener('click', () => {
-    maxAnswer.hidden = !maxAnswer.hidden;
-    revealMax.textContent = maxAnswer.hidden ? 'Reveal the answer' : 'Hide the answer';
+  if (maxAnswer && revealMax) {
+    revealMax.addEventListener('click', () => {
+      maxAnswer.hidden = !maxAnswer.hidden;
+      revealMax.textContent = maxAnswer.hidden ? 'Reveal the answer' : 'Hide the answer';
+    });
+  }
+
+  const basketAnswer = document.getElementById('basket-answer');
+  const revealBaskets = document.getElementById('reveal-baskets');
+  revealBaskets.addEventListener('click', () => {
+    basketAnswer.hidden = !basketAnswer.hidden;
+    revealBaskets.textContent = basketAnswer.hidden ? 'Reveal the rates' : 'Hide the rates';
   });
 
   const measureCases = {
@@ -108,16 +117,32 @@
 
   const starwarsAnswer = document.getElementById('starwars-answer');
   const revealStarwars = document.getElementById('reveal-starwars');
-  revealStarwars.addEventListener('click', () => {
-    starwarsAnswer.hidden = !starwarsAnswer.hidden;
-    revealStarwars.textContent = starwarsAnswer.hidden ? 'Convert to 2024 dollars' : 'Hide the conversion';
-  });
+  if (starwarsAnswer && revealStarwars) {
+    revealStarwars.addEventListener('click', () => {
+      starwarsAnswer.hidden = !starwarsAnswer.hidden;
+      revealStarwars.textContent = starwarsAnswer.hidden ? 'Convert to 2024 dollars' : 'Hide the conversion';
+    });
+  }
 
   const interestAnswer = document.getElementById('interest-answer');
   const revealInterest = document.getElementById('reveal-interest');
   revealInterest.addEventListener('click', () => {
     interestAnswer.hidden = !interestAnswer.hidden;
     revealInterest.textContent = interestAnswer.hidden ? 'Reveal the calculation' : 'Hide the calculation';
+  });
+
+  const wageAnswer = document.getElementById('wage-answer');
+  const revealWage = document.getElementById('reveal-wage');
+  revealWage.addEventListener('click', () => {
+    wageAnswer.hidden = !wageAnswer.hidden;
+    revealWage.textContent = wageAnswer.hidden ? 'Reveal the real change' : 'Hide the real change';
+  });
+
+  const retirementAnswer = document.getElementById('retirement-answer');
+  const revealRetirement = document.getElementById('reveal-retirement');
+  revealRetirement.addEventListener('click', () => {
+    retirementAnswer.hidden = !retirementAnswer.hidden;
+    revealRetirement.textContent = retirementAnswer.hidden ? 'Translate the balance' : 'Hide the translation';
   });
 
   const moneyCases = {
